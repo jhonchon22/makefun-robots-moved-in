@@ -11,8 +11,16 @@ JOKE = (
 )
 
 
+def validate(joke: str) -> str:
+    """Enforce the contest rules: one line, 1-240 characters, not blank."""
+    line = joke.strip()
+    if "\n" in line or not 1 <= len(line) <= 240:
+        raise ValueError(f"joke must be one line of 1-240 chars, got {len(line)}")
+    return line
+
+
 def main() -> None:
-    print(JOKE)
+    print(validate(JOKE))
 
 
 if __name__ == "__main__":
