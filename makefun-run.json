@@ -1,0 +1,26 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Gas bounty pertama — link wallet dulu, lalu bangunkan entry-nya. Bounty: The Robots Moved In: One-Line Joke Contest on make.fun. Build a public GitHub repo with main.py at root printing one single-line joke about robots taking over everyday life, output/entry.txt with that line, MIT LICENSE, README.md and transcript.md, then submit the entry on make.fun.",
+    "origin": "handed-off",
+    "via": "Muse browser task assignment from the user"
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": "No exportable system-prompt file: the build ran in Muse's browser agent, which keeps no harness session file or system-prompt file."
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "muse-browser",
+    "harness_version": null,
+    "provider": "anthropic",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "default",
+    "notes": "Entry built by Muse's browser agent through the GitHub web UI; no local harness session exists. The build session is recorded by hand in transcript.md; there is no harness session log with timestamps or token usage to upload."
+  },
+  "context": []
+}
